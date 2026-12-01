@@ -2,241 +2,386 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#101114">
-  <meta name="description" content="Carl Zerafa — EASA Part-66 B1 Aircraft Engineer. Aviation engineering experience, licences, training and professional contact details.">
-  <title>Carl Zerafa | Aviation Engineering</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090c">
+  <meta name="description" content="Carl Zerafa — EASA Part-66 B1.1 and B1.2 Licensed Aircraft Engineer, currently with VistaJet at the Nice line station. Aviation maintenance, MCC and type-training experience.">
+  <meta property="og:title" content="Carl Zerafa | Aviation Professional Portal">
+  <meta property="og:description" content="EASA Part-66 B1.1 and B1.2 Licensed Aircraft Engineer | Business aviation | Nice, France">
+  <meta property="og:type" content="website">
+  <title>Carl Zerafa | Aviation Professional Portal</title>
   <style>
     :root {
-      --bg: #0b0c0f;
-      --panel: #14161b;
-      --panel-2: #191c22;
-      --text: #f3f4f6;
+      --bg: #08090c;
+      --panel: #111318;
+      --panel-2: #171a20;
+      --line: rgba(255,255,255,.11);
       --muted: #a7abb4;
-      --line: rgba(255,255,255,.10);
-      --red: #a51f32;
-      --red-light: #d34b5e;
-      --gold: #c6a66a;
-      --max: 1080px;
+      --text: #f4f5f7;
+      --red: #e11d32;
+      --red-bright: #ff2c43;
+      --red-dim: rgba(225,29,50,.12);
+      --max: 1240px;
+      --radius: 16px;
+      color-scheme: dark;
     }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top: 86px; }
     body {
-      margin: 0;
-      color: var(--text);
-      background:
-        radial-gradient(ellipse at 85% 0%, rgba(165,31,50,.18), transparent 34rem),
-        linear-gradient(180deg, #101115 0%, var(--bg) 60%);
+      margin: 0; background: var(--bg); color: var(--text);
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
       line-height: 1.6;
     }
-    a { color: inherit; text-decoration: none; }
-    .wrap { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
-    header {
-      border-bottom: 1px solid var(--line);
-      background: rgba(11,12,15,.78);
-      backdrop-filter: blur(14px);
-      position: sticky; top: 0; z-index: 10;
+    a { color: inherit; }
+    button, summary { font: inherit; }
+    .wrap { width: min(var(--max), calc(100% - 44px)); margin-inline: auto; }
+    .topbar {
+      position: sticky; top: 0; z-index: 20; background: rgba(7,8,11,.93);
+      border-bottom: 1px solid rgba(255,255,255,.09); backdrop-filter: blur(14px);
     }
-    .nav { min-height: 72px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
-    .brand { display:flex; align-items:center; gap:12px; font-weight:750; letter-spacing:.02em; }
-    .mark {
-      width: 38px; height: 38px; border-radius: 11px; display:grid; place-items:center;
-      background: linear-gradient(145deg, var(--red-light), #671323);
-      box-shadow: 0 8px 24px rgba(165,31,50,.28);
-      font-size: 15px; font-weight: 850;
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 14px; text-decoration: none; min-width: max-content; }
+    .brand-mark { display: inline-flex; gap: 5px; transform: skew(-28deg); }
+    .brand-mark i { width: 7px; height: 34px; display: block; background: var(--red-bright); }
+    .brand-name { font-size: 15px; letter-spacing: .27em; font-weight: 800; line-height: 1.15; }
+    .brand-sub { display: block; color: #aeb1b9; font-size: 9px; letter-spacing: .30em; margin-top: 5px; font-weight: 500; }
+    .nav-links { display: flex; align-items: center; gap: clamp(16px, 3vw, 38px); }
+    .nav-links a {
+      color: #e5e6e9; text-decoration: none; text-transform: uppercase; font-size: 11px;
+      letter-spacing: .16em; font-weight: 700; padding: 28px 0 25px; border-bottom: 3px solid transparent;
+      transition: color .2s, border-color .2s;
     }
-    .navlinks { display:flex; gap:22px; color:var(--muted); font-size:.91rem; }
-    .navlinks a:hover, .text-link:hover { color:#fff; }
-    .hero { padding: 92px 0 76px; }
-    .eyebrow { color:var(--gold); text-transform:uppercase; letter-spacing:.2em; font-size:.74rem; font-weight:800; }
-    h1 { font-size:clamp(2.5rem, 7vw, 5.3rem); line-height:1.02; letter-spacing:-.055em; margin:18px 0 18px; max-width:850px; }
-    h1 span { color:var(--red-light); }
-    .lead { max-width:720px; color:#c3c6ce; font-size:clamp(1.05rem,2vw,1.25rem); margin:0; }
-    .hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:32px; }
-    .btn { display:inline-flex; align-items:center; justify-content:center; padding:12px 19px; border-radius:8px; font-weight:750; font-size:.92rem; border:1px solid var(--line); transition:.2s ease; }
-    .btn.primary { background:var(--red); border-color:var(--red); }
-    .btn.primary:hover { background:#bd2a40; transform:translateY(-1px); }
-    .btn.secondary:hover { border-color:rgba(255,255,255,.35); background:rgba(255,255,255,.04); }
-    .stats { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:55px; max-width:760px; }
-    .stat { border:1px solid var(--line); background:rgba(255,255,255,.025); border-radius:12px; padding:17px 19px; }
-    .stat strong { display:block; font-size:1.5rem; letter-spacing:-.04em; }
-    .stat span { color:var(--muted); font-size:.82rem; }
-    section { padding:64px 0; border-top:1px solid var(--line); }
-    .section-head { margin-bottom:28px; }
-    .section-head h2 { font-size:clamp(1.7rem,4vw,2.4rem); letter-spacing:-.04em; margin:8px 0; }
-    .section-head p { color:var(--muted); margin:0; max-width:700px; }
-    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
-    .card { background:linear-gradient(145deg, rgba(255,255,255,.045), rgba(255,255,255,.018)); border:1px solid var(--line); border-radius:14px; padding:23px; }
-    .card h3 { margin:0 0 8px; font-size:1.08rem; }
-    .card p { margin:0; color:var(--muted); }
-    .tag { display:inline-block; margin:4px 5px 0 0; padding:6px 10px; border:1px solid rgba(211,75,94,.35); color:#f0b5bd; background:rgba(165,31,50,.10); border-radius:999px; font-size:.78rem; }
-    .timeline { display:grid; gap:14px; }
-    .role { display:grid; grid-template-columns:170px 1fr; gap:22px; padding:21px 0; border-bottom:1px solid var(--line); }
-    .role:last-child { border-bottom:0; }
-    .role .when { color:var(--gold); font-size:.82rem; font-weight:750; text-transform:uppercase; letter-spacing:.08em; }
-    .role h3 { margin:0 0 5px; font-size:1.08rem; }
-    .role p { margin:0; color:var(--muted); }
-    .contact { display:flex; flex-wrap:wrap; gap:12px; margin-top:20px; }
-    footer { border-top:1px solid var(--line); padding:26px 0 38px; color:var(--muted); font-size:.85rem; }
-    .foot { display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
-    @media (max-width:700px) {
-      .wrap { width:min(100% - 30px, var(--max)); }
-      .nav { min-height:64px; }
-      .navlinks { display:none; }
-      .hero { padding:68px 0 55px; }
-      .stats { grid-template-columns:1fr; margin-top:35px; }
-      .grid { grid-template-columns:1fr; }
-      section { padding:49px 0; }
-      .role { grid-template-columns:1fr; gap:5px; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: #fff; border-color: var(--red); }
+    .menu-toggle {
+      display: none; border: 1px solid var(--line); color: var(--text); background: var(--panel);
+      border-radius: 10px; padding: 9px 12px; cursor: pointer;
     }
+    .hero { min-height: 650px; position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; background: #101117; }
+    .hero-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 54%; z-index: -2; }
+    .hero::before {
+      content: ""; position: absolute; inset: 0; z-index: -1;
+      background: linear-gradient(90deg, rgba(5,6,9,.98) 0%, rgba(5,6,9,.91) 29%, rgba(5,6,9,.60) 52%, rgba(5,6,9,.12) 100%),
+                  linear-gradient(0deg, #08090c 0%, rgba(8,9,12,.06) 34%, rgba(8,9,12,.06) 72%, rgba(8,9,12,.55) 100%);
+    }
+    .hero-content { padding: 88px 0 76px; max-width: 680px; }
+    .eyebrow { display: inline-flex; gap: 11px; align-items: center; color: #ff6878; font-size: 11px; letter-spacing: .24em; font-weight: 800; text-transform: uppercase; }
+    .eyebrow::before { content:""; width: 34px; height: 2px; background: var(--red-bright); }
+    h1 { font-size: clamp(43px, 6vw, 76px); line-height: .99; letter-spacing: .035em; margin: 21px 0 17px; }
+    .hero-role { color: #f0f1f3; font-size: clamp(17px, 2vw, 23px); letter-spacing: .13em; line-height: 1.5; text-transform: uppercase; font-weight: 550; }
+    .hero-copy { color: #c6c8ce; max-width: 590px; font-size: 16px; margin: 22px 0 0; }
+    .hero-points { display: grid; gap: 11px; margin: 27px 0 31px; padding: 0; list-style: none; }
+    .hero-points li { display: flex; gap: 13px; align-items: flex-start; color: #eceef1; font-size: 14px; }
+    .hero-points li::before { content: ""; flex: 0 0 8px; height: 8px; margin-top: 7px; border: 2px solid var(--red-bright); transform: rotate(45deg); box-shadow: 0 0 13px rgba(255,44,67,.35); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 46px; padding: 12px 19px;
+      border: 1px solid var(--red); border-radius: 8px; text-decoration: none; text-transform: uppercase;
+      letter-spacing: .12em; font-size: 11px; font-weight: 800; transition: transform .18s, background .18s, border-color .18s;
+    }
+    .btn:hover { transform: translateY(-2px); background: rgba(225,29,50,.13); border-color: #ff5366; }
+    .btn-primary { background: var(--red); color: #fff; box-shadow: 0 8px 30px rgba(225,29,50,.18); }
+    .btn-quiet { background: rgba(7,8,11,.35); border-color: rgba(255,255,255,.32); }
+    .hero-rule { height: 2px; width: 82px; background: var(--red-bright); margin-top: 25px; box-shadow: 0 0 18px rgba(225,29,50,.7); }
+    .quick-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: -35px; position: relative; z-index: 3; }
+    .quick-card {
+      background: linear-gradient(135deg, rgba(25,13,16,.97), rgba(14,15,19,.98)); border: 1px solid rgba(225,29,50,.82);
+      border-radius: 13px; padding: 22px 24px; min-height: 120px; text-decoration: none;
+      display: flex; justify-content: space-between; align-items: center; gap: 18px;
+      box-shadow: 0 16px 38px rgba(0,0,0,.24); transition: transform .2s, box-shadow .2s;
+    }
+    .quick-card:hover { transform: translateY(-5px); box-shadow: 0 17px 40px rgba(225,29,50,.13); }
+    .quick-card strong { display: block; font-size: 17px; letter-spacing: .15em; text-transform: uppercase; }
+    .quick-card span { display: block; color: #b6b8bf; font-size: 13px; margin-top: 4px; }
+    .quick-icon { color: var(--red-bright); font-size: 29px; line-height: 1; }
+    .arrow { color: #fff; font-size: 24px; opacity: .8; }
+    section.content-section { padding: 88px 0 12px; }
+    .section-heading { margin-bottom: 31px; }
+    .section-kicker { color: var(--red-bright); text-transform: uppercase; letter-spacing: .24em; font-weight: 800; font-size: 10px; }
+    h2 { font-size: clamp(29px, 4vw, 42px); line-height: 1.12; letter-spacing: .045em; margin: 10px 0 12px; }
+    .section-intro { color: var(--muted); max-width: 760px; margin: 0; font-size: 15px; }
+    .panel-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .panel { background: linear-gradient(145deg, rgba(23,26,32,.96), rgba(13,15,19,.98)); border: 1px solid var(--line); border-radius: var(--radius); padding: 23px; }
+    .panel-accent { border-top: 2px solid var(--red); }
+    .panel h3 { margin: 0 0 7px; font-size: 18px; letter-spacing: .035em; }
+    .panel p { color: var(--muted); margin: 7px 0 0; font-size: 14px; }
+    .pill {
+      display: inline-flex; align-items: center; border: 1px solid rgba(225,29,50,.43); color: #ff8a97; background: var(--red-dim);
+      border-radius: 99px; padding: 4px 9px; font-size: 9px; letter-spacing: .12em; font-weight: 800; text-transform: uppercase;
+    }
+    .disclosure-list { display: grid; gap: 12px; }
+    details.disclosure { background: var(--panel); border: 1px solid var(--line); border-radius: 13px; overflow: hidden; }
+    details.disclosure[open] { border-color: rgba(225,29,50,.62); }
+    details.disclosure summary { cursor: pointer; list-style: none; padding: 20px 22px; display: flex; justify-content: space-between; align-items: center; gap: 18px; }
+    details.disclosure summary::-webkit-details-marker { display:none; }
+    .summary-main strong { display: block; font-size: 16px; }
+    .summary-main small { display: block; color: var(--muted); font-size: 12px; margin-top: 3px; }
+    .summary-icon { color: var(--red-bright); font-size: 22px; transition: transform .2s; }
+    details[open] .summary-icon { transform: rotate(45deg); }
+    .details-body { border-top: 1px solid var(--line); padding: 17px 22px 22px; color: #c2c5cc; font-size: 14px; }
+    .details-body p { margin: 0 0 11px; }
+    .details-body p:last-child { margin-bottom: 0; }
+    .details-body ul { margin: 9px 0 0; padding-left: 19px; color: #b9bdc6; }
+    .details-body li { margin: 5px 0; }
+    .timeline { position: relative; display: grid; gap: 13px; }
+    .timeline::before { content: ""; position: absolute; top: 20px; bottom: 20px; left: 16px; width: 1px; background: linear-gradient(var(--red), rgba(225,29,50,.08)); }
+    .timeline details { position: relative; padding-left: 46px; }
+    .timeline details::before { content: ""; position: absolute; left: 9px; top: 23px; width: 13px; height: 13px; background: #0c0d11; border: 2px solid var(--red-bright); border-radius: 50%; box-shadow: 0 0 12px rgba(225,29,50,.4); }
+    .timeline .disclosure summary { background: linear-gradient(90deg, rgba(225,29,50,.06), transparent 55%); }
+    .training-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: stretch; }
+    .training-card { background: var(--panel); border: 1px solid var(--line); border-radius: 15px; padding: 22px; display: flex; flex-direction: column; min-height: 100%; }
+    .training-card.featured { border-color: rgba(225,29,50,.54); }
+    .training-card .meta { color: #ff8794; font-size: 10px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .training-card h3 { margin: 10px 0 5px; font-size: 18px; }
+    .training-card p { color: var(--muted); margin: 5px 0 14px; font-size: 13px; }
+    .doc-list { display: grid; gap: 9px; margin-top: auto; padding-top: 13px; }
+    .doc-link {
+      display: flex; align-items: center; justify-content: space-between; gap: 14px; text-decoration: none;
+      background: #1b1e25; border: 1px solid rgba(255,255,255,.10); border-radius: 8px; padding: 12px 13px;
+      font-size: 12px; font-weight: 700; transition: border-color .18s, background .18s;
+    }
+    .doc-link:hover { border-color: var(--red); background: rgba(225,29,50,.09); }
+    .doc-link span:last-child { color: var(--red-bright); white-space: nowrap; }
+    .skills-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; }
+    .skill { background: #12151b; border: 1px solid var(--line); border-radius: 9px; padding: 12px 14px; color: #c6c9d0; font-size: 12px; }
+    .contact-section { margin: 88px 0 55px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 44px 0; background: radial-gradient(ellipse at 50% 0%, rgba(225,29,50,.10), transparent 65%); }
+    .contact-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; margin-top: 24px; }
+    .contact-link { display: flex; align-items: center; gap: 15px; padding: 18px; border: 1px solid rgba(225,29,50,.55); background: rgba(16,18,23,.85); border-radius: 11px; text-decoration: none; min-width: 0; transition: transform .2s, background .2s; }
+    .contact-link:hover { transform: translateY(-3px); background: rgba(225,29,50,.10); }
+    .contact-symbol { color: var(--red-bright); font-size: 24px; font-weight: 800; min-width: 28px; text-align:center; }
+    .contact-link.whatsapp .contact-symbol { color: #27c66d; }
+    .contact-link strong { display:block; font-size: 14px; }
+    .contact-link small { display:block; color: var(--muted); font-size: 11px; overflow-wrap: anywhere; }
+    footer { padding: 22px 0 32px; color: #858a94; font-size: 11px; }
+    .footer-row { display:flex; justify-content:space-between; gap:18px; flex-wrap:wrap; }
+    .footer-accent { color: #c5c7cc; }
+    .privacy-note { color:#8f949e; font-size:11px; margin:17px 0 0; }
+    :focus-visible { outline: 2px solid #ff5366; outline-offset: 3px; }
+    @media (max-width: 900px) { .skills-grid { grid-template-columns: repeat(2,1fr); } }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 30px, var(--max)); }
+      .nav { min-height: 68px; }
+      .brand-name { font-size: 13px; }
+      .brand-mark i { height: 29px; width: 6px; }
+      .menu-toggle { display: inline-flex; align-items:center; gap:8px; }
+      .nav-links { display:none; position:absolute; top:68px; left:0; right:0; padding: 8px 20px 18px; background: rgba(7,8,11,.98); border-bottom: 1px solid var(--line); flex-direction:column; align-items:stretch; gap:0; }
+      .nav-links.open { display:flex; }
+      .nav-links a { padding: 13px 4px; border-bottom: 1px solid rgba(255,255,255,.07); }
+      .hero { min-height: 680px; align-items:flex-end; }
+      .hero-image { object-position: 64% center; }
+      .hero::before { background: linear-gradient(0deg, rgba(5,6,9,.99) 0%, rgba(5,6,9,.88) 45%, rgba(5,6,9,.32) 100%), linear-gradient(90deg, rgba(5,6,9,.45), rgba(5,6,9,.10)); }
+      .hero-content { padding: 110px 0 75px; }
+      .hero-copy { font-size: 14px; }
+      .hero-points li { font-size: 13px; }
+      .quick-grid { grid-template-columns: 1fr; margin-top: -28px; gap: 10px; }
+      .quick-card { min-height: 92px; padding: 17px 19px; }
+      section.content-section { padding-top: 68px; }
+      .panel-grid, .training-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .contact-section { margin-top: 65px; }
+      .footer-row { flex-direction:column; }
+      .skills-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 420px) { .skills-grid { grid-template-columns: 1fr; } .brand-sub { letter-spacing:.22em; font-size:8px; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } *, *::before, *::after { transition:none !important; } }
   </style>
 </head>
 <body>
-  <header>
+  <header class="topbar">
     <div class="wrap nav">
-      <a class="brand" href="#top" aria-label="Carl Zerafa home">
-        <span class="mark">CZ</span>
-        <span>Carl Zerafa <span style="color:var(--red-light)">/</span> Aviation Engineering</span>
+      <a class="brand" href="#home" aria-label="Carl Zerafa home">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i></span>
+        <span><span class="brand-name">CARL ZERAFA</span><span class="brand-sub">AVIATION PROFESSIONAL PORTAL</span></span>
       </a>
-      <nav class="navlinks" aria-label="Main navigation">
-        <a href="#profile">Profile</a>
-        <a href="#credentials">Credentials</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ <span>MENU</span></button>
+      <nav class="nav-links" id="site-nav" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#licences">Licences</a><a href="#experience">Experience</a><a href="#training">Training</a><a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main id="top">
-    <div class="wrap hero">
-      <div class="eyebrow">Aviation Engineering · Professional Profile</div>
-      <h1>Precision, experience<br><span>&amp; commitment</span>.</h1>
-      <p class="lead">Carl Zerafa — EASA Part-66 B1 Aircraft Engineer with more than 16 years of experience across aircraft maintenance, technical operations and line maintenance support.</p>
-      <div class="hero-actions">
-        <a class="btn primary" href="mailto:Czaviomt@gmail.com">Contact me</a>
-        <a class="btn secondary" href="https://www.linkedin.com/in/carl-zerafa-9370a3167/" target="_blank" rel="noopener noreferrer">LinkedIn profile ↗</a>
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <img class="hero-image" src="hero-jet.jpg" alt="Unbranded Challenger-style business jet parked outside an illuminated hangar at dusk">
+      <div class="wrap">
+        <div class="hero-content">
+          <div class="eyebrow">Aircraft Maintenance Professional</div>
+          <h1 id="hero-title">CARL<br>ZERAFA</h1>
+          <div class="hero-role">EASA Part-66 B1.1 &amp; B1.2<br>Licensed Aircraft Engineer</div>
+          <p class="hero-copy">Aviation professional with 16+ years of experience across aircraft maintenance, business aviation and maintenance control operations.</p>
+          <ul class="hero-points">
+            <li>Currently with VistaJet — Nice, France line station</li>
+            <li>EASA B1 Licensed Engineer, currently exercising CAT A privileges</li>
+            <li>Previous experience with Lufthansa Technik Malta and SmartLynx Airlines Malta</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="#experience">Explore experience <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-quiet" href="#contact">Get in touch</a>
+          </div>
+          <div class="hero-rule" aria-hidden="true"></div>
+        </div>
       </div>
-      <div class="stats" aria-label="Professional highlights">
-        <div class="stat"><strong>16+</strong><span>Years in aviation</span></div>
-        <div class="stat"><strong>B1.1 / B1.2</strong><span>EASA Part-66 licence categories</span></div>
-        <div class="stat"><strong>CL350</strong><span>Type training and OJT development</span></div>
-      </div>
+    </section>
+
+    <div class="wrap quick-grid" aria-label="Portal sections">
+      <a class="quick-card" href="#licences"><span><strong>Licences</strong><span>EASA Part-66 B1.1 / B1.2</span></span><span class="quick-icon" aria-hidden="true">▤</span><span class="arrow" aria-hidden="true">›</span></a>
+      <a class="quick-card" href="#experience"><span><strong>Experience</strong><span>Professional career</span></span><span class="quick-icon" aria-hidden="true">▣</span><span class="arrow" aria-hidden="true">›</span></a>
+      <a class="quick-card" href="#training"><span><strong>Training</strong><span>Type training &amp; certificates</span></span><span class="quick-icon" aria-hidden="true">◇</span><span class="arrow" aria-hidden="true">›</span></a>
     </div>
 
-    <section id="profile">
+    <section class="content-section" id="licences">
       <div class="wrap">
-        <div class="section-head">
-          <div class="eyebrow">01 / Profile</div>
-          <h2>About me</h2>
-          <p>An aviation maintenance professional with a broad operational background, combining hands-on engineering experience with maintenance control and AOG coordination.</p>
+        <div class="section-heading">
+          <div class="section-kicker">Professional authorisations</div>
+          <h2>LICENCES</h2>
+          <p class="section-intro">EASA Part-66 licence covering B1.1 Aeroplanes Turbine and B1.2 Aeroplanes Piston categories. The public document copy has personal identifiers and other private details withheld.</p>
         </div>
-        <div class="grid">
-          <article class="card">
-            <h3>Engineering approach</h3>
-            <p>Focused on safe, compliant and reliable aircraft maintenance, with an appreciation for clear technical records, teamwork and operational priorities.</p>
+        <div class="panel-grid">
+          <article class="panel panel-accent">
+            <span class="pill">EASA Part-66</span>
+            <h3>B1.1 — Aeroplanes Turbine</h3>
+            <p>Category B1.1 is shown on the supplied EASA Part-66 licence.</p>
+            <p><a class="btn btn-primary" href="easa-part66-b1-licence-public.pdf" target="_blank" rel="noopener">Open licence document ↗</a></p>
           </article>
-          <article class="card">
-            <h3>Operational experience</h3>
-            <p>Background spanning line maintenance, aircraft maintenance engineering, maintenance control and AOG recovery coordination in demanding operational environments.</p>
+          <article class="panel panel-accent">
+            <span class="pill">EASA Part-66</span>
+            <h3>B1.2 — Aeroplanes Piston</h3>
+            <p>Category B1.2 is shown on the supplied EASA Part-66 licence.</p>
+            <p><a class="btn btn-primary" href="easa-part66-b1-licence-public.pdf" target="_blank" rel="noopener">Open licence document ↗</a></p>
           </article>
+        </div>
+        <div class="panel" style="margin-top:16px;">
+          <h3>Licence details</h3>
+          <p>The supplied licence copy lists both B1.1 and B1.2 categories, states “No Limitations” on the limitations page, and shows a validity date of 24 August 2027. Please refer to the issuing authority for any current status or privilege confirmation.</p>
         </div>
       </div>
     </section>
 
-    <section id="credentials">
+    <section class="content-section" id="experience">
       <div class="wrap">
-        <div class="section-head">
-          <div class="eyebrow">02 / Credentials</div>
-          <h2>Licences &amp; professional development</h2>
-          <p>Qualifications, training and ongoing aircraft-specific development.</p>
-        </div>
-        <div class="grid">
-          <article class="card">
-            <h3>EASA Part-66 Aircraft Maintenance Licence</h3>
-            <p>B1.1 and B1.2 categories.</p>
-            <div style="margin-top:13px"><span class="tag">B1.1</span><span class="tag">B1.2</span></div>
-          </article>
-          <article class="card">
-            <h3>SOFEMA — CAMO Diploma</h3>
-            <p>Completed CAMO learning path and diploma programme.</p>
-          </article>
-          <article class="card">
-            <h3>Academy 147</h3>
-            <p>Theory and practical training completed through Academy 147, with EASA and UK CAA training certificates.</p>
-          </article>
-          <article class="card">
-            <h3>Bombardier Challenger 350</h3>
-            <p>CL350 type training completed as part of professional development, with aircraft-specific OJT and licence endorsement progression in focus.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="eyebrow">03 / Career</div>
-          <h2>Professional experience</h2>
-          <p>Experience across maintenance engineering and technical operations.</p>
+        <div class="section-heading">
+          <div class="section-kicker">Career history</div>
+          <h2>EXPERIENCE</h2>
+          <p class="section-intro">Aircraft maintenance, line and base maintenance, maintenance control, troubleshooting and AOG coordination across business aviation and airline environments.</p>
         </div>
         <div class="timeline">
-          <div class="role">
-            <div class="when">Current role</div>
-            <div><h3>VistaJet — Aircraft Maintenance</h3><p>Working in business aviation maintenance operations, supporting aircraft maintenance and continuing professional development, including Challenger 350 experience. Current role includes CAT A responsibilities.</p></div>
-          </div>
-          <div class="role">
-            <div class="when">Previous</div>
-            <div><h3>SmartLynx Airlines Malta — Maintenance Control</h3><p>Maintenance Control Centre engineering support, coordinating technical matters and aircraft maintenance requirements in an airline operational environment.</p></div>
-          </div>
-          <div class="role">
-            <div class="when">Previous</div>
-            <div><h3>Lufthansa Technik Malta — Aviation Mechanic</h3><p>Approximately 10 years of aircraft maintenance experience, developing practical engineering knowledge and maintenance skills.</p></div>
-          </div>
-          <div class="role">
-            <div class="when">Earlier experience</div>
-            <div><h3>General Aviation &amp; AOG Operations</h3><p>Experience as a GA Aircraft Engineer and AOG Maintenance Operations Controller, including coordination of aircraft recovery and maintenance support.</p></div>
-          </div>
+          <details class="disclosure" open>
+            <summary><span class="summary-main"><strong>VistaJet</strong><small>Current role · EASA B1 Licensed Engineer · Nice, France line station</small></span><span class="summary-icon" aria-hidden="true">＋</span></summary>
+            <div class="details-body">
+              <p>Working as an EASA B1 Licensed Engineer at VistaJet’s Nice line station in France, currently exercising CAT A privileges.</p>
+              <p><strong>Previous VistaJet role:</strong> Maintenance Operations Controller (MCC), supporting flight crew with technical matters, evaluating aircraft discrepancies and coordinating operational recovery.</p>
+              <ul><li>Coordinated AOG and diversion recovery with the Operations Control Centre.</li><li>Prepared recovery plans and supported return-to-service coordination.</li><li>Managed parts requisitions and liaison with suppliers and operational stakeholders.</li></ul>
+            </div>
+          </details>
+          <details class="disclosure">
+            <summary><span class="summary-main"><strong>SmartLynx Airlines Malta</strong><small>Previous role · MCC Engineer</small></span><span class="summary-icon" aria-hidden="true">＋</span></summary>
+            <div class="details-body">
+              <ul><li>Supported timely aircraft release and coordinated maintenance activity to maintain airworthiness and operational readiness.</li><li>Managed AOG recovery coordination, prepared work orders and liaised with stakeholders.</li><li>Coordinated maintenance schedules with OCC, base maintenance and line stations.</li><li>Supported engineering and AMO teams with troubleshooting and technical-data interpretation.</li><li>Prepared critical and delay reports in line with established procedures.</li></ul>
+            </div>
+          </details>
+          <details class="disclosure">
+            <summary><span class="summary-main"><strong>General Aircraft Maintenance Malta</strong><small>Previous role · Aircraft Maintenance Engineer</small></span><span class="summary-icon" aria-hidden="true">＋</span></summary>
+            <div class="details-body">
+              <ul><li>Performed line and base maintenance and aircraft troubleshooting.</li><li>Certified maintenance work on company and third-party aircraft.</li><li>Worked in accordance with EASA, CAD and manufacturer requirements.</li><li>Coordinated with suppliers and subcontractors for parts and services.</li></ul>
+            </div>
+          </details>
+          <details class="disclosure">
+            <summary><span class="summary-main"><strong>General Aviation Maintenance Malta</strong><small>Previous role · Aircraft Maintenance Technician</small></span><span class="summary-icon" aria-hidden="true">＋</span></summary>
+            <div class="details-body">
+              <ul><li>Assisted with line and base maintenance of company aircraft.</li><li>Carried out troubleshooting support and maintenance record-keeping in accordance with EASA standards.</li><li>Supported parts inventory management and refuelling operations.</li></ul>
+            </div>
+          </details>
+          <details class="disclosure">
+            <summary><span class="summary-main"><strong>Lufthansa Technik Malta</strong><small>Previous role · Aircraft Mechanic Level 2</small></span><span class="summary-icon" aria-hidden="true">＋</span></summary>
+            <div class="details-body">
+              <ul><li>Performed base and line maintenance on Airbus and Boeing fleets.</li><li>Led small teams during inspections, troubleshooting and defect rectification.</li><li>Developed aircraft maintenance experience alongside EASA Part-66 licensing and type-training pathways.</li><li>Selected for international assignments, including Airbus A330 and A350 projects.</li></ul>
+            </div>
+          </details>
+          <details class="disclosure">
+            <summary><span class="summary-main"><strong>PharOS</strong><small>Additional technical experience · Manufacturing Support Technician</small></span><span class="summary-icon" aria-hidden="true">＋</span></summary>
+            <div class="details-body">
+              <ul><li>Performed preventive and corrective maintenance on manufacturing equipment.</li><li>Supported equipment installation and qualification activities.</li><li>Prepared SOPs and maintenance records in a cGMP environment.</li></ul>
+            </div>
+          </details>
         </div>
       </div>
     </section>
 
-    <section id="expertise">
+    <section class="content-section" id="training">
       <div class="wrap">
-        <div class="section-head">
-          <div class="eyebrow">04 / Expertise</div>
-          <h2>Areas of experience</h2>
-          <p>A practical mix of engineering, coordination and maintenance systems exposure.</p>
+        <div class="section-heading">
+          <div class="section-kicker">Qualifications &amp; development</div>
+          <h2>TRAINING</h2>
+          <p class="section-intro">Selected aircraft type training, technical training and continuing-airworthiness development. Open the individual documents to view the public certificate copies.</p>
         </div>
-        <div class="grid">
-          <article class="card"><h3>Aircraft maintenance</h3><p>Line maintenance, aircraft troubleshooting and maintenance support.</p></article>
-          <article class="card"><h3>AOG coordination</h3><p>Technical coordination and aircraft recovery support in time-critical situations.</p></article>
-          <article class="card"><h3>Maintenance systems</h3><p>Experience with AMOS, TechLog and MOS environments.</p></article>
-          <article class="card"><h3>Technical operations</h3><p>Maintenance control, operational communication and coordination with maintenance teams.</p></article>
+        <div class="training-grid">
+          <article class="training-card featured">
+            <div class="meta">Academy 147 · EASA &amp; UK CAA</div>
+            <h3>Bombardier Challenger 350 — BD-100-1A10 (Honeywell AS907) B1/B2</h3>
+            <p>Theoretical and practical elements of the aircraft type-training course, with separate certificate copies for EASA and UK CAA approvals.</p>
+            <div class="doc-list">
+              <a class="doc-link" href="academy147-uk-theory.jpg" target="_blank" rel="noopener"><span>UK CAA — Theoretical element</span><span>Open ↗</span></a>
+              <a class="doc-link" href="academy147-uk-practical.jpg" target="_blank" rel="noopener"><span>UK CAA — Practical element</span><span>Open ↗</span></a>
+              <a class="doc-link" href="academy147-easa-theory.jpg" target="_blank" rel="noopener"><span>EASA — Theoretical element</span><span>Open ↗</span></a>
+              <a class="doc-link" href="academy147-easa-practical.jpg" target="_blank" rel="noopener"><span>EASA — Practical element</span><span>Open ↗</span></a>
+            </div>
+          </article>
+          <article class="training-card">
+            <div class="meta">AP Malta · Aircraft Type Training</div>
+            <h3>Bombardier BD-700 2A12 — GE Passport 20</h3>
+            <p>Certificate of Recognition for the theoretical elements of the Global 7500 course, Level 1/C.</p>
+            <div class="doc-list"><a class="doc-link" href="ap-malta-bd700-ge-passport20-public.pdf" target="_blank" rel="noopener"><span>AP Malta — Certificate of Recognition</span><span>Open ↗</span></a></div>
+            <div style="height:24px"></div>
+            <div class="meta">SOFEMA Aviation Academy</div>
+            <h3>CAMO Learning Diploma</h3>
+            <p>Diploma in Continuing Airworthiness Management Organisation, covering aircraft maintenance planning, reliability, MMEL/MEL, engine condition monitoring, technical records and EASA Part-CAMO regulatory topics.</p>
+            <div class="doc-list"><a class="doc-link" href="sofema-camo-diploma.pdf" target="_blank" rel="noopener"><span>SOFEMA — Two-page diploma</span><span>Open ↗</span></a></div>
+            <div style="height:24px"></div>
+            <div class="meta">ROTAX · Certificate of Attendance</div>
+            <h3>Carburettor Training — ROTAX 912/914 Series</h3>
+            <p>Certificate of attendance for carburettor training, provided by Luciano Sorlini SpA. The public PDF contains page 1 only from the original multi-page upload.</p>
+            <div class="doc-list"><a class="doc-link" href="rotax-912-914-carburettor-training.pdf" target="_blank" rel="noopener"><span>ROTAX certificate — Page 1 only</span><span>Open ↗</span></a></div>
+          </article>
+        </div>
+        <p class="privacy-note">Public certificate copies have personal details withheld where appropriate. Original uploaded documents are not included in this website package. The EASA Part-66 licence PDF is a privacy-redacted public copy. Only page 1 of the ROTAX upload is included.</p>
+      </div>
+    </section>
+
+    <section class="content-section" id="skills">
+      <div class="wrap">
+        <div class="section-heading"><div class="section-kicker">Technical strengths</div><h2>CORE SKILLS</h2><p class="section-intro">A selection of technical and operational strengths from aircraft maintenance and maintenance-control roles.</p></div>
+        <div class="skills-grid">
+          <div class="skill">Line &amp; base maintenance</div><div class="skill">Aircraft troubleshooting</div><div class="skill">Defect rectification</div><div class="skill">MCC operations &amp; AOG recovery</div>
+          <div class="skill">Maintenance planning &amp; coordination</div><div class="skill">Technical records &amp; TechLog</div><div class="skill">AMOS / MOS systems</div><div class="skill">EASA &amp; CAD compliance</div>
+          <div class="skill">Technical-data interpretation</div><div class="skill">Team leadership</div><div class="skill">Stakeholder coordination</div><div class="skill">Maltese · English · Italian</div>
         </div>
       </div>
     </section>
 
-    <section id="contact">
+    <section class="contact-section" id="contact">
       <div class="wrap">
-        <div class="section-head">
-          <div class="eyebrow">05 / Contact</div>
-          <h2>Let's connect</h2>
-          <p>For professional enquiries, networking and aviation-related opportunities, feel free to get in touch.</p>
-        </div>
-        <div class="contact">
-          <a class="btn primary" href="mailto:Czaviomt@gmail.com">Czaviomt@gmail.com</a>
-          <a class="btn secondary" href="https://www.linkedin.com/in/carl-zerafa-9370a3167/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a>
+        <div class="section-kicker">Professional enquiries</div>
+        <h2>LET’S CONNECT</h2>
+        <p class="section-intro">For professional enquiries, opportunities or further information, use one of the direct contact links below.</p>
+        <div class="contact-grid">
+          <a class="contact-link" href="mailto:Czaviomt@gmail.com"><span class="contact-symbol" aria-hidden="true">✉</span><span><strong>Email</strong><small>Czaviomt@gmail.com</small></span></a>
+          <a class="contact-link" href="https://www.linkedin.com/in/carl-zerafa-9370a3167/" target="_blank" rel="noopener"><span class="contact-symbol" aria-hidden="true">in</span><span><strong>LinkedIn</strong><small>Professional profile</small></span></a>
+          <a class="contact-link whatsapp" href="https://wa.me/35679990468" target="_blank" rel="noopener"><span class="contact-symbol" aria-hidden="true">◉</span><span><strong>WhatsApp</strong><small>+356 7999 0468 · Start a conversation</small></span></a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <div class="wrap foot">
-      <span>© <span id="year">2026</span> Carl Zerafa · Aviation Engineering</span>
-      <span>Professional profile · EASA Part-66 B1</span>
-    </div>
-  </footer>
+  <footer><div class="wrap footer-row"><span>© 2026 <span class="footer-accent">Carl Zerafa</span> · Aviation Professional Portal</span><span>Aircraft maintenance · Professional experience · Technical training</span></div></footer>
+  <script>
+    const menuButton = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('#site-nav');
+    menuButton.addEventListener('click', () => {
+      const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+      menuButton.setAttribute('aria-expanded', String(!isOpen));
+      nav.classList.toggle('open', !isOpen);
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open'); menuButton.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
 </body>
 </html>
