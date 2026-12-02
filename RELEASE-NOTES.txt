@@ -1,0 +1,20 @@
+CARL ZERAFA - AIRCRAFT ENGINEERING PORTFOLIO
+RELEASE NOTES
+
+This release replaces the previous prototype with a mobile-first executive aviation portfolio.
+
+Highlights:
+- Cinematic unbranded Challenger-style business jet hero image.
+- Premium black / charcoal / crimson visual system.
+- Responsive navigation and section layout for mobile devices.
+- Profile, Part-66 licence, experience, training, core expertise and contact sections.
+- Downloadable two-page professional CV.
+- Separate current VistaJet engineering role and previous VistaJet Maintenance Operations Controller role.
+- Combined General Aviation Maintenance Malta engineering / technician experience.
+- No employment dates or employment durations in the Experience section or CV.
+- Academy 147 documents redacted to hide date/place of birth.
+- The supplied EASA and AP Malta documents are privacy-cleaned public copies.
+- ROTAX PDF contains page 1 only from the original multi-page upload.
+- Training evidence is not described as a type endorsement on the Part-66 licence.
+
+The site remains a static GitHub Pages project. No build tools, accounts, API keys or server are required.

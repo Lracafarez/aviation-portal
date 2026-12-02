@@ -1,0 +1,41 @@
+CARL ZERAFA — AIRCRAFT ENGINEERING PORTFOLIO
+GITHUB PAGES UPLOAD GUIDE (iPHONE / ANDROID / DESKTOP)
+
+WHAT IS IN THIS PACKAGE
+- index.html: complete responsive portfolio homepage
+- hero-jet.jpg: cinematic, unbranded Challenger-style business jet image
+- Carl-Zerafa-Professional-CV.pdf: updated two-page professional CV
+- easa-part66-b1-licence-public.pdf: two-page public licence copy with personal identifiers withheld
+- Academy 147 certificates: four individual public PDF copies (EASA and UK CAA, theoretical and practical)
+- ap-malta-bd700-ge-passport20-public.pdf: AP Malta certificate of recognition
+- sofema-camo-diploma.pdf: two-page SOFEMA CAMO diploma and topic list
+- rotax-912-914-carburettor-training.pdf: page 1 only from the ROTAX upload
+
+BEFORE UPLOADING
+1. Download this ZIP and extract it using the Files app (iPhone) or your computer's archive utility.
+2. Open the extracted folder named aviation-portal-release.
+3. You should see index.html and all the supporting JPG/PDF files together in the same folder.
+4. Upload the FILES INSIDE that folder to the ROOT of your existing GitHub repository. Do not upload only the ZIP, and do not upload the enclosing folder as a nested folder.
+
+UPLOAD TO THE EXISTING GITHUB REPOSITORY
+1. Open https://github.com/lracafarez/aviation-portal and sign in.
+2. Open the repository's main file list.
+3. Choose Add file -> Upload files. On a phone, use the browser's desktop-site option if the upload control is not visible.
+4. Select all files inside aviation-portal-release, including index.html, hero-jet.jpg and every PDF.
+5. Check that the upload path is the repository root (not a subfolder).
+6. Commit the changes to the branch used by GitHub Pages (usually main).
+7. Keep the filenames exactly as supplied; index.html must remain lowercase.
+8. Open https://lracafarez.github.io/aviation-portal/ and refresh. GitHub Pages can take several minutes to publish a change.
+
+IMPORTANT FOR YOUR NFC TAG
+The website address has not changed. Your existing NFC tag should continue to open the same URL after the repository is updated; there is no need to reprogramme it, unless it currently stores a different address.
+
+PRIVACY & ACCURACY
+- Only public-safe copies of the certificates are included. Academy 147 copies conceal the date/place-of-birth line. The EASA and AP Malta public document copies also withhold personal identifiers.
+- The CV is newly formatted and does not include employment dates or employment durations.
+- The Experience section intentionally has no employment dates or durations.
+- The Challenger 350 / BD-100-1A10, GE Passport 20 / Global 7500 and ROTAX certificates are shown as training evidence only. No aircraft type endorsement is claimed on the basis of those certificates.
+- Current VistaJet role is described as EASA B1 Licensed Engineer at the Nice line station, currently exercising CAT A privileges.
+
+IF THE SITE LOOKS OLD AFTER COMMITTING
+Close the website tab, open the URL again, or refresh after a short interval. Check the repository root contains the new lowercase index.html and supporting files.
