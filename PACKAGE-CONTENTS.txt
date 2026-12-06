@@ -1,15 +1,20 @@
 FILES IN THIS RELEASE
+index.html
+zerafa-aviation-logo.png
+favicon.svg
+favicon.png
+apple-touch-icon.png
+hero-jet.jpg
 Carl-Zerafa-Professional-CV.pdf
+easa-part66-b1-licence-public.pdf
+academy147-uk-theory.pdf
+academy147-uk-practical.pdf
+academy147-easa-theory.pdf
+academy147-easa-practical.pdf
+ap-malta-bd700-ge-passport20-public.pdf
+sofema-camo-diploma.pdf
+rotax-912-914-carburettor-training.pdf
 RELEASE-NOTES.txt
 UPLOAD-GUIDE.txt
-academy147-easa-practical.pdf
-academy147-easa-theory.pdf
-academy147-uk-practical.pdf
-academy147-uk-theory.pdf
-ap-malta-bd700-ge-passport20-public.pdf
-easa-part66-b1-licence-public.pdf
-favicon.svg
-hero-jet.jpg
-index.html
-rotax-912-914-carburettor-training.pdf
-sofema-camo-diploma.pdf
+
+Upload all files to the root of the existing GitHub Pages repository.

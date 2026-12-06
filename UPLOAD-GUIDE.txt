@@ -1,8 +1,11 @@
-CARL ZERAFA — AIRCRAFT ENGINEERING PORTFOLIO
+ZERAFA AVIATION — AIRCRAFT ENGINEERING
 GITHUB PAGES UPLOAD GUIDE (iPHONE / ANDROID / DESKTOP)
 
 WHAT IS IN THIS PACKAGE
-- index.html: complete responsive portfolio homepage
+- index.html: complete responsive Zerafa Aviation website
+- zerafa-aviation-logo.png: custom aircraft-inspired logo and wordmark used in the header
+- favicon.svg and favicon.png: matching browser icons
+- apple-touch-icon.png: matching iPhone Home Screen icon
 - hero-jet.jpg: cinematic, unbranded Challenger-style business jet image
 - Carl-Zerafa-Professional-CV.pdf: updated two-page professional CV
 - easa-part66-b1-licence-public.pdf: two-page public licence copy with personal identifiers withheld
@@ -13,18 +16,18 @@ WHAT IS IN THIS PACKAGE
 
 BEFORE UPLOADING
 1. Download this ZIP and extract it using the Files app (iPhone) or your computer's archive utility.
-2. Open the extracted folder named aviation-portal-release.
-3. You should see index.html and all the supporting JPG/PDF files together in the same folder.
+2. Open the folder created when your phone extracts the ZIP archive.
+3. You should see index.html, the Zerafa Aviation logo, favicon files, the aircraft image and all supporting PDF files together in the same folder.
 4. Upload the FILES INSIDE that folder to the ROOT of your existing GitHub repository. Do not upload only the ZIP, and do not upload the enclosing folder as a nested folder.
 
 UPLOAD TO THE EXISTING GITHUB REPOSITORY
 1. Open https://github.com/lracafarez/aviation-portal and sign in.
 2. Open the repository's main file list.
 3. Choose Add file -> Upload files. On a phone, use the browser's desktop-site option if the upload control is not visible.
-4. Select all files inside aviation-portal-release, including index.html, hero-jet.jpg and every PDF.
+4. Select all files inside aviation-portal-release, including index.html, zerafa-aviation-logo.png, favicon.svg, favicon.png, apple-touch-icon.png, hero-jet.jpg and every PDF.
 5. Check that the upload path is the repository root (not a subfolder).
 6. Commit the changes to the branch used by GitHub Pages (usually main).
-7. Keep the filenames exactly as supplied; index.html must remain lowercase.
+7. Keep the filenames exactly as supplied; index.html must remain lowercase. The logo and icon files must be uploaded with it or the branded header and browser icon will not display.
 8. Open https://lracafarez.github.io/aviation-portal/ and refresh. GitHub Pages can take several minutes to publish a change.
 
 IMPORTANT FOR YOUR NFC TAG

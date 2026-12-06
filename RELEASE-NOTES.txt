@@ -1,20 +1,15 @@
-CARL ZERAFA - AIRCRAFT ENGINEERING PORTFOLIO
-RELEASE NOTES
+ZERAFA AVIATION — BRAND IDENTITY UPDATE
 
-This release replaces the previous prototype with a mobile-first executive aviation portfolio.
+This update applies the approved Zerafa Aviation identity across the existing portfolio site.
 
-Highlights:
-- Cinematic unbranded Challenger-style business jet hero image.
-- Premium black / charcoal / crimson visual system.
-- Responsive navigation and section layout for mobile devices.
-- Profile, Part-66 licence, experience, training, core expertise and contact sections.
-- Downloadable two-page professional CV.
-- Separate current VistaJet engineering role and previous VistaJet Maintenance Operations Controller role.
-- Combined General Aviation Maintenance Malta engineering / technician experience.
-- No employment dates or employment durations in the Experience section or CV.
-- Academy 147 documents redacted to hide date/place of birth.
-- The supplied EASA and AP Malta documents are privacy-cleaned public copies.
-- ROTAX PDF contains page 1 only from the original multi-page upload.
-- Training evidence is not described as a type endorsement on the Part-66 licence.
+Brand changes:
+- Replaces the two-line red header mark with the custom aircraft-inspired crimson symbol.
+- Replaces the header name with ZERAFA AVIATION.
+- Uses AIRCRAFT ENGINEERING as the grey subline; removes PORTFOLIO from the brand lockup.
+- Updates browser title, social share title and footer branding.
+- Replaces the old two-stripe favicon with the new aircraft-inspired mark.
+- Adds a matching Apple touch icon for iPhone home-screen bookmarking.
+
+All professional profile content, employment history, certificate descriptions, document links, CV and existing website URL are retained.
 
 The site remains a static GitHub Pages project. No build tools, accounts, API keys or server are required.
