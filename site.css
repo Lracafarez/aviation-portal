@@ -193,49 +193,237 @@
   .about-founder .founder-grid img { width: 145px; height: 175px; }
 }
 
-/* ZERAFA AVIATION — HERO IMAGE FINAL ADJUSTMENTS */
 
-/* Desktop and laptop */
+/* ==========================================================
+   ZERAFA AVIATION — RESPONSIVE HERO + FIXED NAVIGATION
+   Uses hero-jet.jpeg on desktop and mobile.
+   ========================================================== */
+
+/* Keep the navigation fixed in view and in the requested order. */
+.topbar {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 1000 !important;
+  background: rgba(7, 8, 10, .96) !important;
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+.topbar .nav {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+}
+.topbar .nav-links {
+  display: flex !important;
+  position: static !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  transform: none !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: clamp(14px, 2.2vw, 30px) !important;
+  width: auto !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+.topbar .nav-links a {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-height: 44px !important;
+  padding: 10px 0 !important;
+  white-space: nowrap !important;
+  font-size: 10px !important;
+  letter-spacing: .13em !important;
+}
+
+/* Desktop hero: panoramic framing with aircraft to the right,
+   dark negative space on the left for the title. */
 .hero {
-    position: relative;
-    overflow: hidden;
-    background: #08090b;
+  min-height: min(780px, calc(100svh - 92px)) !important;
+  min-height: min(780px, calc(100vh - 92px)) !important;
+  background: #08090b !important;
+  isolation: isolate;
 }
-
 .hero-photo {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: 58% 48%;
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: 61% 50% !important;
+  transform: scale(1.015);
+}
+.hero:before {
+  background:
+    linear-gradient(90deg,
+      rgba(5, 6, 8, .97) 0%,
+      rgba(5, 6, 8, .82) 29%,
+      rgba(5, 6, 8, .36) 54%,
+      rgba(5, 6, 8, .08) 100%),
+    linear-gradient(0deg,
+      rgba(8, 9, 11, .96) 0%,
+      rgba(8, 9, 11, .05) 34%,
+      rgba(8, 9, 11, .16) 100%) !important;
+}
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 650px !important;
 }
 
-/* Mobile and iPhone */
+/* Profile: make the aircraft photograph visible in the profile intro. */
+.profile-page-intro {
+  position: relative !important;
+  isolation: isolate !important;
+  overflow: hidden !important;
+  min-height: 390px;
+  padding: 76px 0 52px !important;
+  background: #08090b !important;
+}
+.profile-page-intro:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg,
+      rgba(5, 6, 8, .97) 0%,
+      rgba(5, 6, 8, .82) 36%,
+      rgba(5, 6, 8, .38) 68%,
+      rgba(5, 6, 8, .16) 100%),
+    linear-gradient(0deg, #08090b 0%, transparent 42%),
+    url("hero-jet.jpeg") 61% 50% / cover no-repeat;
+}
+.profile-page-intro > .wrap {
+  position: relative;
+  z-index: 1;
+}
+
+/* Contact: same image, darker overlay for legible form and contact details. */
+.contact-page:before {
+  background:
+    linear-gradient(90deg,
+      rgba(5, 6, 8, .96) 0%,
+      rgba(5, 6, 8, .82) 42%,
+      rgba(5, 6, 8, .52) 72%,
+      rgba(5, 6, 8, .28) 100%),
+    url("hero-jet.jpeg") 60% center / cover no-repeat !important;
+}
+
+/* About: use the same new aircraft image, without the old Home-page text crop. */
+.about-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #08090b !important;
+}
+.about-hero:before {
+  background:
+    linear-gradient(90deg, rgba(5, 6, 8, .96), rgba(5, 6, 8, .64) 58%, rgba(5, 6, 8, .28)),
+    url("hero-jet.jpeg") 61% center / cover no-repeat !important;
+}
+
+/* iPhone and narrow screens: reserve a clean upper image area and put
+   the copy over a smooth dark fade below it, rather than cropping the plane away. */
 @media (max-width: 760px) {
-    .hero {
-        min-height: 760px;
-        align-items: flex-end;
-    }
+  .topbar .nav {
+    height: 70px !important;
+    gap: 8px !important;
+  }
+  .topbar .brand {
+    flex: 0 1 auto !important;
+    min-width: 0 !important;
+  }
+  .topbar .brand-logo {
+    display: block !important;
+    width: clamp(92px, 29vw, 150px) !important;
+    max-height: 42px !important;
+    object-fit: contain !important;
+  }
+  .topbar .nav-links {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    gap: clamp(9px, 2.6vw, 16px) !important;
+  }
+  .topbar .nav-links a {
+    min-height: 44px !important;
+    padding: 8px 0 !important;
+    font-size: clamp(8px, 2.25vw, 10px) !important;
+    letter-spacing: .045em !important;
+  }
 
-    .hero-photo {
-        width: 100%;
-        height: 68%;
-        top: 0;
-        bottom: auto;
-        object-fit: cover;
-        object-position: 72% center;
-    }
+  .hero {
+    min-height: 760px !important;
+    align-items: flex-end !important;
+  }
+  .hero-photo {
+    inset: 0 0 auto 0 !important;
+    width: 100% !important;
+    height: 440px !important;
+    object-fit: cover !important;
+    object-position: 72% 48% !important;
+    transform: none !important;
+  }
+  .hero:before {
+    background:
+      linear-gradient(0deg,
+        #08090b 0%,
+        rgba(8, 9, 11, .98) 24%,
+        rgba(8, 9, 11, .74) 47%,
+        rgba(8, 9, 11, .18) 78%,
+        rgba(8, 9, 11, .12) 100%) !important;
+  }
+  .hero:after {
+    height: 120px !important;
+    background: linear-gradient(0deg, #08090b, transparent) !important;
+  }
+  .hero-inner {
+    width: 100%;
+    max-width: none !important;
+    padding: 340px 0 58px !important;
+  }
+  .hero h1 {
+    font-size: clamp(46px, 12vw, 60px) !important;
+  }
+  .hero-copy {
+    max-width: 100%;
+  }
 
-    .hero:before {
-        background:
-            linear-gradient(
-                0deg,
-                #08090b 5%,
-                rgba(8,9,11,.94) 35%,
-                rgba(8,9,11,.30) 100%
-            );
-    }
+  .profile-page-intro {
+    min-height: 420px !important;
+    padding: 285px 0 38px !important;
+  }
+  .profile-page-intro:before {
+    background:
+      linear-gradient(0deg,
+        #08090b 0%,
+        rgba(8, 9, 11, .96) 24%,
+        rgba(8, 9, 11, .62) 52%,
+        rgba(8, 9, 11, .12) 100%),
+      url("hero-jet.jpeg") 72% 42% / auto 310px no-repeat !important;
+  }
 
-    .hero-inner {
-        padding: 100px 0 65px;
-    }
+  .contact-page:before {
+    background:
+      linear-gradient(0deg, rgba(8, 9, 11, .97), rgba(8, 9, 11, .58)),
+      url("hero-jet.jpeg") 72% 20% / auto 360px no-repeat !important;
+  }
+  .about-hero:before {
+    background:
+      linear-gradient(0deg, rgba(8, 9, 11, .97), rgba(8, 9, 11, .42)),
+      url("hero-jet.jpeg") 72% 32% / auto 340px no-repeat !important;
+  }
+}
+@media (max-width: 360px) {
+  .topbar .nav { gap: 5px !important; }
+  .topbar .brand-logo { width: 82px !important; }
+  .topbar .nav-links { gap: 7px !important; }
+  .topbar .nav-links a {
+    font-size: 7.5px !important;
+    letter-spacing: .025em !important;
+  }
 }
