@@ -18,3 +18,16 @@ The form is configured to send to czaviomt@gmail.com using FormSubmit. On first 
 
 UPLOAD
 Upload the four files above to the repository root, replacing the existing index.html and adding the other three files. Do not delete your existing images, CV or certificate PDFs. Then commit the changes. Test Home, Profile, CV download, Contact, WhatsApp and the contact form.
+
+
+UPDATE NOTES
+- The original page content and shared styling are retained.
+- Profile intro now uses the same hero-jet.png background image as Home and Contact.
+- Contact background now also references hero-jet.png.
+- Profile and Contact navigation links are forced visible on small iPhone screens.
+- favicon.png is added for the browser tab, made from the supplied original Zerafa Aviation wing logo.
+
+UPLOAD:
+Replace index.html, profile.html, contact.html and site.css in the repository root.
+Also upload the new favicon.png.
+Keep the existing zerafa-aviation-logo.png, hero-jet.png, CV and all certificate PDFs.
