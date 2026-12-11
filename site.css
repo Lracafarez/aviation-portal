@@ -64,7 +64,7 @@
 /* About page — matches the approved Zerafa Aviation visual identity */
 .about-page{background:var(--bg);overflow:hidden}
 .about-hero{position:relative;isolation:isolate;min-height:280px;display:flex;align-items:center;background:#08090b}
-.about-hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,7,10,.98) 0%,rgba(5,7,10,.84) 42%,rgba(5,7,10,.24) 100%),url("hero-jet.jpg") center 48%/cover no-repeat}
+.about-hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,7,10,.98) 0%,rgba(5,7,10,.84) 42%,rgba(5,7,10,.24) 100%),url("about-hero.jpg") center 48%/cover no-repeat}
 .about-hero-inner{padding:42px 0 48px}
 .about-hero h1{font-size:clamp(38px,5vw,66px);margin:18px 0 12px;line-height:.98}
 .about-tagline{font-size:clamp(12px,1.3vw,16px);font-weight:750;letter-spacing:.18em;text-transform:uppercase;color:#f1f3f6}

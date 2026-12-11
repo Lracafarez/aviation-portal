@@ -23,3 +23,10 @@ What changes:
 - Logo remains the existing original Zerafa Aviation logo; clicking it returns to Home.
 
 Do not delete the CV or certificate PDFs.
+
+
+DUPLICATE TITLE CORRECTION:
+The original hero-jet.jpg is a complete Home-page hero image with the Home title and button already embedded in the picture.
+The About hero now uses about-hero.jpg, a clean crop of the aircraft/hangar side of that same photograph, so the Home-page lettering no longer appears behind the About title.
+The Home page continues to use the original hero-jet.jpg unchanged.
+Upload the new about-hero.jpg into the repository root.
