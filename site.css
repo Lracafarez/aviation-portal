@@ -38,7 +38,7 @@
 .profile-page-intro p,.contact-hero p{color:#bfc2c7;max-width:700px}
 .profile-cv-cta{margin-top:22px}
 .contact-page{position:relative;isolation:isolate;overflow:hidden;min-height:calc(100vh - 92px);padding:72px 0 90px;background:#08090b}
-.contact-page:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(5,6,8,.98) 0%,rgba(5,6,8,.91) 36%,rgba(5,6,8,.72) 70%,rgba(5,6,8,.4) 100%),url('hero-jet.jpg') center/cover no-repeat}
+.contact-page:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(5,6,8,.98) 0%,rgba(5,6,8,.91) 36%,rgba(5,6,8,.72) 70%,rgba(5,6,8,.4) 100%),url('hero-jet.jpeg') center/cover no-repeat}
 .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:46px;align-items:center}
 .contact-info h1{font-size:clamp(46px,6vw,76px);line-height:.98;font-weight:500;margin:20px 0}
 .contact-info .lead{max-width:470px;color:#c5c7cb}
@@ -172,7 +172,7 @@
   .about-hero:before {
     background:
       linear-gradient(0deg, rgba(5,7,10,.96) 0%, rgba(5,7,10,.76) 58%, rgba(5,7,10,.22) 100%),
-      url("hero-jet.jpg") 62% center / cover no-repeat;
+      url("hero-jet.jpeg") 62% center / cover no-repeat;
   }
   .about-hero-inner { padding: 42px 0 34px; }
   .about-hero h1 { font-size: clamp(34px, 9vw, 48px); }
