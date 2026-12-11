@@ -9,7 +9,7 @@ FILES TO UPLOAD TO THE ROOT OF YOUR EXISTING aviation-portal REPOSITORY
 
 IMPORTANT: Keep your existing image and document files in the repository. These pages use the existing filenames:
 - zerafa-aviation-logo.png (your existing logo)
-- hero-jet.png (your existing aircraft hero image)
+- hero-jet.jpg (your existing aircraft hero image)
 - Carl-Zerafa-CV.pdf (your renamed CV)
 - existing licence and training PDF files linked from profile.html
 
@@ -18,13 +18,3 @@ The form is configured to send to czaviomt@gmail.com using FormSubmit. On first 
 
 UPLOAD
 Upload the four files above to the repository root, replacing the existing index.html and adding the other three files. Do not delete your existing images, CV or certificate PDFs. Then commit the changes. Test Home, Profile, CV download, Contact, WhatsApp and the contact form.
-
-
-TARGETED FIXES IN THIS PACKAGE
-- The Profile page now displays the existing hero-jet.png aircraft image near the top.
-- Profile and Contact links are visible directly in the mobile header on iPhone-sized screens.
-- The original logo filename zerafa-aviation-logo.png is unchanged and remains the same on all pages.
-- The Home and Contact designs/content are otherwise retained from the original package.
-
-Upload index.html, profile.html, contact.html and site.css to the repository root.
-Keep the existing zerafa-aviation-logo.png, hero-jet.png, CV and certificate PDFs.
