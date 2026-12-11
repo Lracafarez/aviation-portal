@@ -116,3 +116,22 @@
   .profile-visual { max-height: 150px; margin-bottom: 24px; }
   .profile-visual img { max-height: 150px; }
 }
+
+/* Unified page identity: original logo and the same aviation photo on all pages. */
+.profile-page-intro {position:relative; isolation:isolate; overflow:hidden; min-height:440px; display:flex; align-items:center; padding:76px 0 84px; background:#08090b;}
+.profile-page-intro::before {content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(5,6,8,.97) 0%,rgba(5,6,8,.90) 42%,rgba(5,6,8,.42) 100%),url('hero-jet.jpg') center 46%/cover no-repeat;}
+.profile-page-intro::after {content:"";position:absolute;inset:auto 0 0;height:100px;z-index:-1;background:linear-gradient(0deg,#07090d,transparent);}
+.profile-intro-content{max-width:760px;}
+.profile-page-intro h1{font-size:clamp(52px,7vw,86px);letter-spacing:.02em;}
+.profile-page-intro p{font-size:16px;line-height:1.75;color:#c5cbd4;max-width:650px;}
+.profile-page-intro .actions{margin-top:24px;}
+.profile-page-intro + .wrap{padding-top:10px;}
+.nav-links a[aria-current="page"]{border-bottom-color:var(--red2);color:#fff;}
+@media(max-width:720px){
+ .nav{height:72px;gap:12px;}
+ .brand-logo{width:clamp(115px,34vw,165px);max-height:52px;}
+ .nav-links{display:flex!important;position:static!important;gap:clamp(10px,3vw,20px);}
+ .nav-links a{display:inline-flex!important;align-items:center;min-height:44px;padding:8px 0!important;white-space:nowrap;font-size:clamp(9px,2.7vw,11px);}
+ .profile-page-intro{min-height:360px;padding:54px 0 64px;}
+ .profile-page-intro::before{background-position:60% center;}
+}

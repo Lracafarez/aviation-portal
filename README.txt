@@ -1,17 +1,9 @@
-ZERAFА AVIATION WEBSITE UPDATE — FIXED VERSION
+ZERAFA AVIATION — CONSISTENT DESIGN FIX
 
-This package fixes:
-1. Profile page now includes an aircraft image at the top.
-2. Profile and Contact links remain visible and tappable on iPhone/mobile screens.
-3. Logo and aircraft image filenames now match the image files included in this package.
+Upload the four files index.html, profile.html, contact.html, and site.css to the ROOT of your aviation-portal GitHub repository, replacing their current versions.
 
-UPLOAD:
-- Upload index.html, profile.html, contact.html and site.css to the repository root.
-- Upload zerafa-logo.png and front-facing-jet.png to the repository root too.
-- Replace the existing files with these versions when GitHub asks.
-- Keep your existing CV and certificate PDFs in the repository.
+IMPORTANT: Keep your ORIGINAL zerafa-aviation-logo.png and hero-jet.jpg in the repository root. These files are referenced by all three pages; do not replace them with a different logo or image. Keep your CV and certificate PDFs.
 
-IMPORTANT:
-- Keep all six files together in the repository root.
-- Do not delete the CV or certificate PDFs.
-- After committing, open the site on your iPhone and refresh the page.
+All three pages now share the original logo, aircraft photo, navigation and palette. Profile and Contact navigation links remain visible on iPhone. The Profile page has a matching aircraft background rather than an awkward standalone picture.
+
+After committing, refresh the website on iPhone and desktop.
