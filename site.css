@@ -61,9 +61,7 @@
 @media(max-width:460px){.wrap{width:calc(100% - 32px)}.nav{gap:10px}.brand-logo{width:min(185px,48vw)}.nav-links{gap:13px}.nav-links a{font-size:9px;letter-spacing:.08em}.contact-form{grid-template-columns:1fr}.contact-form .full{grid-column:auto}.contact-form button{grid-column:auto}}
 
 
-/* === Requested consistency fixes: shared aircraft background and mobile navigation === */
-
-/* Profile intro uses the same aircraft photograph and dark treatment as Home/Contact. */
+/* === Corrected shared aircraft background: use the existing hero-jet.jpg === */
 .profile-page-intro {
   position: relative;
   isolation: isolate;
@@ -76,64 +74,76 @@
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(90deg, rgba(5,6,8,.96) 0%, rgba(5,6,8,.83) 48%, rgba(5,6,8,.62) 100%),
-    linear-gradient(0deg, #08090b 0%, rgba(8,9,11,.10) 65%),
-    url("hero-jet.png") center 48% / cover no-repeat;
+    linear-gradient(90deg, rgba(5,7,10,.96) 0%, rgba(5,7,10,.84) 48%, rgba(5,7,10,.68) 100%),
+    linear-gradient(0deg, #08090b 0%, rgba(8,9,11,.10) 55%),
+    url("hero-jet.jpg") center 48% / cover no-repeat;
 }
 .profile-page-intro > .wrap {
   position: relative;
   z-index: 1;
-  padding-top: 20px;
-  padding-bottom: 38px;
 }
 
-/* Contact keeps the same aircraft asset as the Home and Profile pages. */
+/* Contact already references hero-jet.jpg; reinforce the same image and overlay. */
 .contact-page::before {
   background:
-    linear-gradient(90deg, rgba(5,6,8,.98) 0%, rgba(5,6,8,.91) 36%, rgba(5,6,8,.72) 70%, rgba(5,6,8,.40) 100%),
-    url("hero-jet.png") center / cover no-repeat;
+    linear-gradient(90deg, rgba(5,6,8,.97) 0%, rgba(5,6,8,.89) 42%, rgba(5,6,8,.66) 100%),
+    url("hero-jet.jpg") center / cover no-repeat;
 }
 
-/* On phones, show Profile and Contact directly in the header; no hidden menu. */
+/* Keep the original Home hero image visible behind its existing dark overlay. */
+.hero-photo {
+  display: block;
+}
+
+/* iPhone/mobile: show Profile and Contact directly, side by side, in the header. */
 @media (max-width: 720px) {
-  .nav {
-    height: 74px;
-    gap: 8px;
-    justify-content: space-between;
-  }
-  .brand {
-    flex: 0 1 auto;
-    min-width: 0;
-  }
-  .brand-logo {
-    width: clamp(112px, 34vw, 185px);
-    max-height: 46px;
-  }
-  .nav-links {
+  .topbar .nav {
     display: flex !important;
-    position: static;
-    flex: 0 0 auto;
-    flex-direction: row;
-    align-items: center;
-    justify-content: flex-end;
-    gap: clamp(10px, 3vw, 18px);
-    padding: 0;
-    background: transparent;
-    border: 0;
+    height: 74px !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
   }
-  .nav-links a {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    padding: 10px 0;
-    white-space: nowrap;
-    font-size: clamp(9px, 2.5vw, 11px);
-    letter-spacing: .08em;
-    border-bottom: 2px solid transparent;
+  .topbar .brand {
+    display: flex !important;
+    flex: 0 1 auto !important;
+    min-width: 0 !important;
+  }
+  .topbar .brand-logo {
+    display: block !important;
+    width: clamp(105px, 33vw, 165px) !important;
+    max-height: 44px !important;
+  }
+  .topbar .nav-links {
+    display: flex !important;
+    position: static !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    flex: 0 0 auto !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: clamp(9px, 3vw, 17px) !important;
+    width: auto !important;
+    height: auto !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+    transform: none !important;
+  }
+  .topbar .nav-links a {
+    display: inline-flex !important;
+    align-items: center !important;
+    min-height: 44px !important;
+    padding: 8px 0 !important;
+    white-space: nowrap !important;
+    font-size: clamp(8px, 2.4vw, 10px) !important;
+    letter-spacing: .07em !important;
   }
 }
 @media (max-width: 360px) {
-  .brand-logo { width: 106px; }
-  .nav-links { gap: 9px; }
-  .nav-links a { font-size: 8px; letter-spacing: .04em; }
+  .topbar .brand-logo { width: 96px !important; }
+  .topbar .nav-links { gap: 8px !important; }
+  .topbar .nav-links a { font-size: 8px !important; letter-spacing: .035em !important; }
 }
