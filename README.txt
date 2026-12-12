@@ -1,21 +1,24 @@
-ZERAFА AVIATION — RESPONSIVE BACKGROUND & NAVIGATION UPDATE
+ZERAFA AVIATION WEBSITE UPDATE
 
-Based on the approved Zerafa Aviation website package.
+This package contains the website pages and assets for the approved navigation and logo layout update.
 
-Changes:
-1. Updated Home hero image uses hero-jet.jpeg with separate desktop and iPhone framing and dark blending.
-2. Profile introduction now visibly uses hero-jet.jpeg as its aircraft background on laptop and iPhone.
-3. Contact and About backgrounds use the same hero-jet.jpeg with page-appropriate dark overlays.
-4. Navigation order is now ABOUT, PROFILE, CONTACT on every page.
-5. Navigation remains sticky at the top and the three tabs stay visible on iPhone.
+CHANGES
+- New geometric wordmark logo with aerodynamic arc and the tagline AIRCRAFT ENGINEERING • OPERATIONAL EXCELLENCE.
+- Home page: no logo in the top navigation; large logo is placed beside the aircraft on desktop and stacked responsively on mobile.
+- Inner pages: compact logo on the top left.
+- Login button on desktop and mobile.
+- Mobile navigation uses a hamburger menu.
+- Profile is hidden from the Home page navigation, but visible on About, Contact, Profile and Login pages.
+- The News page file is retained for possible future use, but the News navigation tab has been removed.
+- Existing dark/red/gold/warm-white website palette is retained.
 
-Upload/replace these files in the repository root:
-- index.html
-- about.html
-- profile.html
-- contact.html
-- site.css
-- hero-jet.jpeg
+UPLOAD
+1. Extract this ZIP.
+2. Upload and replace the included website files in the GitHub repository root.
+3. Keep any other repository files you need that are not included here.
+4. The Profile page expects Carl-Zerafa-CV.pdf, included in this package.
 
-Keep the existing zerafa-aviation-logo.png, CV and certificate PDFs.
-The old hero-jet.jpg may remain in the repository, but the updated pages use hero-jet.jpeg.
+IMPORTANT
+The Login page is a visual placeholder only. It is not connected to authentication and does not provide secure account access yet.
+
+The package is a static website update. Check it on desktop and mobile after GitHub Pages finishes publishing.

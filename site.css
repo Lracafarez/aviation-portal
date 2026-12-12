@@ -427,3 +427,106 @@
     letter-spacing: .025em !important;
   }
 }
+
+
+/* Navigation update: About, Contact and a separate Login destination. */
+.nav-actions{display:flex;align-items:center;flex:0 0 auto}
+.nav-login{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 15px;border:1px solid rgba(215,185,142,.58);border-radius:7px;background:rgba(215,185,142,.08);color:#f1d6b1;text-decoration:none;font-size:10px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.nav-login:hover,.nav-login[aria-current="page"]{background:rgba(200,16,46,.2);border-color:#f02b49;color:#fff}
+.editorial-page{min-height:calc(100vh - 150px);background:radial-gradient(ellipse at 82% 4%,rgba(200,16,46,.15),transparent 40%),#08090b}
+.editorial-hero{padding:105px 0 76px;border-bottom:1px solid rgba(255,255,255,.09);background:linear-gradient(90deg,rgba(5,6,8,.95),rgba(5,6,8,.72)),url("hero-jet.jpeg") 62% 48%/cover no-repeat}
+.editorial-hero h1,.login-panel h1{font-size:clamp(48px,7vw,86px);font-weight:550;line-height:.96;letter-spacing:.015em;margin:24px 0}
+.editorial-lead{max-width:680px;color:#c9cbd0;font-size:clamp(15px,1.8vw,19px)}
+.editorial-intro{display:grid;grid-template-columns:110px minmax(0,720px);gap:38px;padding-top:68px;padding-bottom:90px}
+.editorial-rule{width:3px;min-height:180px;background:linear-gradient(var(--red2),rgba(240,43,73,.08))}
+.editorial-intro h2{font-size:clamp(25px,3.3vw,38px);font-weight:550;line-height:1.2;margin:13px 0}
+.editorial-intro p{color:#bfc2c7;max-width:690px;font-size:14px}
+.editorial-note{margin-top:24px;padding:16px 18px;border-left:2px solid var(--red2);background:rgba(255,255,255,.035);font-size:12px!important}
+.login-page{min-height:calc(100vh - 180px);display:grid;place-items:center;padding:70px 24px;background:radial-gradient(ellipse at 50% 25%,rgba(200,16,46,.16),transparent 52%),#08090b}
+.login-panel{width:min(100%,560px);padding:clamp(28px,5vw,54px);border:1px solid rgba(215,185,142,.25);border-radius:16px;background:rgba(17,18,22,.86);box-shadow:0 24px 70px rgba(0,0,0,.38)}
+.login-panel h1{font-size:clamp(46px,6vw,68px)}
+.login-panel p{max-width:420px;color:#c1c4ca;font-size:14px}
+.login-status{display:flex;align-items:center;gap:10px;margin:26px 0;padding:13px 15px;border:1px solid rgba(215,185,142,.2);border-radius:8px;color:#d9c7ae;font-size:11px}
+.login-status span{width:8px;height:8px;border-radius:50%;background:#d7b98e;box-shadow:0 0 12px rgba(215,185,142,.5)}
+@media(max-width:760px){
+ .topbar .nav{gap:7px!important}
+ .topbar .brand-logo{width:clamp(76px,22vw,120px)!important;max-height:40px!important}
+ .topbar .nav-links{display:flex!important;position:static!important;flex-direction:row!important;align-items:center!important;gap:clamp(7px,2vw,12px)!important;padding:0!important;background:transparent!important;border:0!important;flex:0 1 auto!important}
+ .topbar .nav-links a{font-size:clamp(7px,1.9vw,9px)!important;letter-spacing:.035em!important;padding:8px 0!important;min-height:40px!important;white-space:nowrap!important;border-bottom:2px solid transparent!important}
+ .topbar .nav-actions{flex:0 0 auto!important}
+ .topbar .nav-login{min-height:34px!important;padding:0 7px!important;font-size:8px!important;letter-spacing:.05em!important}
+ .editorial-hero{padding:78px 0 58px;background-position:68% center}
+ .editorial-intro{grid-template-columns:20px minmax(0,1fr);gap:18px;padding-top:48px;padding-bottom:65px}
+}
+@media(max-width:360px){.topbar .nav{gap:5px!important}.topbar .brand-logo{width:70px!important}.topbar .nav-links{gap:6px!important}.topbar .nav-links a{font-size:6.8px!important}.topbar .nav-login{padding:0 5px!important;font-size:7px!important}}
+
+
+/* ==========================================================
+   APPROVED BRAND / NAVIGATION UPDATE — DECEMBER 2026
+   Retains the existing Zerafa Aviation colour palette.
+   ========================================================== */
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.nav-login{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:40px;padding:0 15px;border:1px solid rgba(215,185,142,.62);border-radius:7px;background:rgba(215,185,142,.07);color:#f1d6b1;text-decoration:none;font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;white-space:nowrap}
+.nav-login:hover,.nav-login:focus-visible{background:rgba(229,27,53,.16);border-color:var(--red2);color:#fff}
+.login-user{font-size:14px;line-height:1}
+.menu-toggle{display:none;border:1px solid rgba(215,185,142,.45);border-radius:7px;background:rgba(215,185,142,.06);color:#f1d6b1;padding:8px 11px;font-size:19px;line-height:1;cursor:pointer}
+.brand-logo{width:clamp(150px,20vw,245px);max-height:62px}
+.nav{gap:20px}
+.nav-links a[aria-current="page"]{color:#fff;border-color:var(--red2)}
+.home-topbar .home-brand{display:none}
+.home-topbar .nav{justify-content:flex-end}
+.home-hero{min-height:700px;display:flex;align-items:center;background:#08090b}
+.home-hero .hero-photo{object-position:48% center}
+.home-hero .hero-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(5,7,10,.08) 0%,rgba(5,7,10,.08) 42%,rgba(5,7,10,.86) 62%,rgba(5,7,10,.98) 100%),linear-gradient(0deg,#07090d 0%,transparent 24%,rgba(7,9,13,.12) 100%)}
+.home-hero-layout{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;min-height:700px;position:relative;z-index:1}
+.home-brand-panel{padding:55px 0 70px 28px;max-width:620px}
+.home-logo{display:block;width:100%;height:auto;max-width:620px;object-fit:contain}
+.home-intro{max-width:500px;margin:24px 0 24px;color:#c4c7cc;font-size:15px;line-height:1.7}
+.home-brand-panel .btn{font-size:10px}
+/* Inner pages: compact brand left, navigation and login right. */
+.topbar:not(.home-topbar) .nav{justify-content:space-between}
+.topbar:not(.home-topbar) .brand{flex:0 1 245px}
+.topbar:not(.home-topbar) .nav-actions{gap:10px}
+@media(max-width:950px) and (min-width:721px){
+ .brand-logo{width:clamp(125px,18vw,190px)}
+ .nav-links{gap:14px}
+ .nav-links a{font-size:9px;letter-spacing:.09em}
+ .nav-login{padding:0 10px}
+}
+@media(max-width:720px){
+ .topbar .nav{height:72px;gap:10px;justify-content:space-between}
+ .topbar:not(.home-topbar) .brand{flex:0 1 auto;max-width:52vw}
+ .brand-logo{width:clamp(118px,39vw,175px);max-height:48px}
+ .nav-actions{margin-left:auto;gap:8px}
+ .nav-login{min-height:35px;padding:0 9px;font-size:9px;letter-spacing:.07em}
+ .menu-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:38px;min-height:36px}
+ .nav-links{display:none;position:absolute;left:0;right:0;top:72px;z-index:1001;padding:8px 22px 16px;background:rgba(7,9,13,.98);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}
+ .nav-links.open{display:flex}
+ .nav-links a{display:flex;min-height:44px;padding:12px 4px;border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.14em}
+ .home-topbar .nav{justify-content:flex-end}
+ .home-hero{min-height:calc(100svh - 72px);align-items:flex-end}
+ .home-hero .hero-photo{object-position:55% 38%}
+ .home-hero .hero-shade{background:linear-gradient(0deg,rgba(5,7,10,.99) 0%,rgba(5,7,10,.96) 34%,rgba(5,7,10,.38) 72%,rgba(5,7,10,.12) 100%)}
+ .home-hero-layout{display:flex;min-height:calc(100svh - 72px);align-items:flex-end;width:100%}
+ .home-hero-spacer{display:none}
+ .home-brand-panel{width:100%;max-width:560px;margin:0 auto;padding:35px 0 48px;text-align:center}
+ .home-logo{max-width:480px;margin:0 auto}
+ .home-intro{font-size:13px;margin:17px auto 19px;max-width:420px}
+ .home-brand-panel .actions{justify-content:center}
+}
+@media(max-width:390px){
+ .topbar .nav{gap:7px}
+ .topbar:not(.home-topbar) .brand{max-width:47vw}
+ .brand-logo{width:clamp(105px,36vw,140px)}
+ .nav-login{padding:0 7px;font-size:8px}
+ .home-brand-panel{padding-bottom:38px}
+ .home-intro{font-size:12px}
+}
+/* Final mobile-menu precedence over earlier legacy responsive overrides. */
+@media(max-width:720px){
+ .topbar .nav-links{display:none!important;position:absolute!important;left:0!important;right:0!important;top:72px!important;z-index:1001!important;visibility:visible!important;opacity:1!important;transform:none!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important;gap:0!important;width:100%!important;height:auto!important;padding:8px 22px 16px!important;margin:0!important;background:rgba(7,9,13,.98)!important;border:0!important;border-bottom:1px solid var(--line)!important}
+ .topbar .nav-links.open{display:flex!important}
+ .topbar .nav-links a{display:flex!important;min-height:44px!important;padding:12px 4px!important;font-size:10px!important;letter-spacing:.14em!important;white-space:nowrap!important;border-bottom:1px solid var(--line)!important}
+ .topbar .menu-toggle{display:inline-flex!important}
+ .topbar .nav-login{display:inline-flex!important}
+}
