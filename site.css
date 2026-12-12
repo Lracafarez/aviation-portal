@@ -530,3 +530,50 @@
  .topbar .menu-toggle{display:inline-flex!important}
  .topbar .nav-login{display:inline-flex!important}
 }
+
+/* HOMEPAGE LOGO POSITION — DESKTOP LEFT, MOBILE CENTRED */
+
+/* Desktop */
+.home-hero-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+}
+
+.home-brand-panel {
+  padding: 55px 0 70px;
+  max-width: 620px;
+  margin-left: 0;
+  margin-right: auto;
+  text-align: left;
+}
+
+.home-logo {
+  display: block;
+  width: 100%;
+  max-width: 620px;
+  height: auto;
+  margin: 0;
+  object-fit: contain;
+}
+
+/* Mobile */
+@media (max-width: 720px) {
+  .home-hero-layout {
+    display: flex;
+    align-items: flex-end;
+  }
+
+  .home-brand-panel {
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 35px 0 48px;
+    text-align: center;
+  }
+
+  .home-logo {
+    max-width: 480px;
+    margin: 0 auto;
+  }
+}
