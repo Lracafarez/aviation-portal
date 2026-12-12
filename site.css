@@ -477,8 +477,8 @@
 .home-topbar .nav{justify-content:flex-end}
 .home-hero{min-height:700px;display:flex;align-items:center;background:#08090b}
 .home-hero .hero-photo{object-position:48% center}
-.home-hero .hero-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(5,7,10,.08) 0%,rgba(5,7,10,.08) 42%,rgba(5,7,10,.86) 62%,rgba(5,7,10,.98) 100%),linear-gradient(0deg,#07090d 0%,transparent 24%,rgba(7,9,13,.12) 100%)}
-.home-hero-layout{display:grid;grid-template-columns:1.04fr .96fr;align-items:center;min-height:700px;position:relative;z-index:1}
+.home-hero .hero-shade{position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(5,7,10,.94) 0%,rgba(5,7,10,.82) 38%,rgba(5,7,10,.20) 68%,rgba(5,7,10,.08) 100%),linear-gradient(0deg,#07090d 0%,transparent 24%,rgba(7,9,13,.12) 100%)}
+.home-hero-layout{display:grid;grid-template-columns:1fr;align-items:center;min-height:700px;position:relative;z-index:1}
 .home-brand-panel{padding:55px 0 70px 28px;max-width:620px}
 .home-logo{display:block;width:100%;height:auto;max-width:620px;object-fit:contain}
 .home-intro{max-width:500px;margin:24px 0 24px;color:#c4c7cc;font-size:15px;line-height:1.7}
