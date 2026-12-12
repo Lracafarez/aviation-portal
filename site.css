@@ -530,3 +530,50 @@
  .topbar .menu-toggle{display:inline-flex!important}
  .topbar .nav-login{display:inline-flex!important}
 }
+
+/* ZERAFA AVIATION — HOMEPAGE LOGO POSITION FIX */
+
+/* Desktop: logo on the left */
+@media (min-width: 721px) {
+  .home-hero-layout {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    align-items: center !important;
+  }
+
+  .home-hero-spacer {
+    display: none !important;
+  }
+
+  .home-brand-panel {
+    max-width: 620px !important;
+    margin-left: 0 !important;
+    margin-right: auto !important;
+    padding: 0 0 70px !important;
+    text-align: left !important;
+  }
+
+  .home-logo {
+    display: block !important;
+    margin-left: 0 !important;
+    max-width: 620px !important;
+  }
+
+  /* Darken the left side behind the logo */
+  .home-hero .hero-shade {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(5,7,10,.97) 0%,
+        rgba(5,7,10,.82) 38%,
+        rgba(5,7,10,.30) 70%,
+        rgba(5,7,10,.08) 100%
+      ),
+      linear-gradient(
+        0deg,
+        #07090d 0%,
+        transparent 30%,
+        rgba(7,9,13,.12) 100%
+      ) !important;
+  }
+}
