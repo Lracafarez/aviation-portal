@@ -574,3 +574,57 @@
         rgba(7,9,13,.12) 100%) !important;
   }
 }
+
+/* PERSONAL ABOUT PAGE — Carl Zerafa */
+.about-me-page{background:var(--bg);overflow:hidden}
+.about-me-hero{position:relative;isolation:isolate;overflow:hidden;background:#08090b;border-bottom:1px solid rgba(215,185,142,.15)}
+.about-me-hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,6,8,.98) 0%,rgba(5,6,8,.86) 43%,rgba(5,6,8,.45) 100%),url("about-hero.jpg") center 48%/cover no-repeat}
+.about-me-hero-grid{min-height:390px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(210px,.7fr);gap:54px;align-items:center;padding-top:38px;padding-bottom:38px}
+.about-me-heading h1{font-size:clamp(58px,8vw,100px);font-weight:500;line-height:.86;letter-spacing:.015em;margin:22px 0 18px}
+.about-me-heading h1 span{color:#d7b98e}
+.about-me-subtitle{max-width:560px;color:#e0e0e2;font-size:clamp(15px,1.7vw,20px);letter-spacing:.045em;line-height:1.55}
+.about-me-portrait{margin:0;justify-self:end;width:min(100%,300px);height:320px;position:relative}
+.about-me-portrait:after{content:"";position:absolute;inset:12px -12px -12px 12px;border:1px solid rgba(215,185,142,.55);border-radius:8px;z-index:-1}
+.about-me-portrait img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 25%;border-radius:8px;border:1px solid rgba(255,255,255,.16)}
+.about-me-content{padding-bottom:60px}
+.about-me-section{display:grid;grid-template-columns:minmax(180px,.62fr) minmax(0,1.38fr);gap:42px;padding:48px 0;border-bottom:1px solid var(--line);align-items:start}
+.about-me-index{display:flex;align-items:center;gap:14px;color:#d7b98e;font-size:23px;font-weight:800;letter-spacing:.04em}
+.about-me-index span{font-size:10px;line-height:1.5;letter-spacing:.16em;text-transform:uppercase;color:#aeb5bf;font-weight:800}
+.about-me-copy{max-width:780px}
+.about-me-copy p{font-size:14px;line-height:1.8;color:#c4cad2;margin:0 0 15px}
+.about-me-copy .about-me-lead{font-size:17px;line-height:1.75;color:#f0f1f2}
+.about-me-copy h2{font-size:clamp(22px,3vw,32px);line-height:1.2;font-weight:500;color:#e7c58f;margin:0 0 18px}
+.career-path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:30px;padding-top:18px;border-top:1px solid rgba(215,185,142,.25)}
+.career-stop{position:relative;display:flex;flex-direction:column;gap:6px;padding:0 10px 0 0}
+.career-stop:before{content:"";position:absolute;top:-23px;left:0;width:8px;height:8px;border-radius:50%;background:var(--red2);box-shadow:0 0 0 4px rgba(240,43,73,.12)}
+.career-stop span{font-size:9px;color:#d7b98e;letter-spacing:.14em}
+.career-stop strong{font-size:12px;line-height:1.35;color:#f1f2f4}
+.career-stop small{font-size:10px;line-height:1.45;color:var(--muted)}
+.about-highlight-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:24px}
+.about-highlight-row>div{padding:16px;border:1px solid rgba(215,185,142,.2);border-radius:9px;background:linear-gradient(145deg,#15181e,#0e1014)}
+.about-highlight-row strong,.about-highlight-row span{display:block}
+.about-highlight-row strong{font-size:13px;color:#f0d7b4}
+.about-highlight-row span{font-size:11px;color:var(--muted);margin-top:5px}
+.about-values{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.about-values span{padding:8px 12px;border:1px solid rgba(215,185,142,.24);border-radius:100px;color:#e0d0b9;background:rgba(215,185,142,.045);font-size:11px}
+.about-me-looking-ahead{border-bottom:0;padding-bottom:28px}
+.about-me-signoff{font-size:clamp(20px,3vw,29px)!important;font-style:italic;color:#e7c58f!important;margin:24px 0!important}
+@media(max-width:760px){
+ .about-me-hero-grid{grid-template-columns:minmax(0,1fr) 120px;gap:18px;min-height:280px;padding-top:30px;padding-bottom:30px}
+ .about-me-heading h1{font-size:clamp(48px,11vw,68px);margin:17px 0 13px}
+ .about-me-subtitle{font-size:13px}
+ .about-me-portrait{width:116px;height:160px}
+ .about-me-portrait:after{inset:7px -7px -7px 7px}
+ .about-me-section{grid-template-columns:1fr;gap:15px;padding:30px 0}
+ .about-me-index{font-size:19px}
+ .about-me-copy .about-me-lead{font-size:15px}
+ .career-path{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}
+ .about-highlight-row{grid-template-columns:1fr}
+}
+@media(max-width:420px){
+ .about-me-hero-grid{grid-template-columns:minmax(0,1fr) 96px;gap:13px}
+ .about-me-portrait{width:94px;height:138px}
+ .about-me-heading h1{font-size:46px}
+ .about-me-subtitle{font-size:12px}
+ .career-stop strong{font-size:11px}
+}
